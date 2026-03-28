@@ -28,25 +28,13 @@ git clone https://github.com/carlosmolina55/comandia.git
 cd comandia
 ```
 
-### 2. Create a virtual environment (Optional but Recommended)
-
-```bash
-python -m venv venv
-
-# On Windows:
-venv\Scripts\activate
-
-# On Linux/macOS:
-source venv/bin/activate
-```
-
-### 3. Install dependencies
+### 2. Install dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 4. Configure the API Key
+### 3. Configure the API Key
 
 Create a `.env` file in the root of the project (if it doesn't already exist) or modify it. You must add your Google Gemini API key:
 
@@ -54,7 +42,7 @@ Create a `.env` file in the root of the project (if it doesn't already exist) or
 GEMINI_API_KEY=your_api_key_here
 ```
 
-### 5. Add Comandia to your System PATH
+### 4. Add Comandia to your System PATH
 
 Adding the tool to your PATH allows you to run `comandia` globally from any folder in your terminal. This is a vital step for the command to work seamlessly.
 

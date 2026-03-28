@@ -1,4 +1,4 @@
-🌍 *Read this in: [English](README.md)*
+🌍 *Leer en: [English](README.md)*
 
 # Comandia
 
@@ -28,25 +28,13 @@ git clone https://github.com/carlosmolina55/comandia.git
 cd comandia
 ```
 
-### 2. Crear un entorno virtual (Opcional pero Recomendado)
-
-```bash
-python -m venv venv
-
-# En Windows:
-venv\Scripts\activate
-
-# En Linux/macOS:
-source venv/bin/activate
-```
-
-### 3. Instalar las dependencias
+### 2. Instalar las dependencias
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 4. Configuración estricta de la API Key
+### 3. Configuración estricta de la API Key
 
 Crea un archivo `.env` en la raíz del proyecto (si no existe ya) o modifícalo. Debes añadir tu API key de Google Gemini de forma estricta para protegerla:
 
@@ -54,7 +42,7 @@ Crea un archivo `.env` en la raíz del proyecto (si no existe ya) o modifícalo.
 GEMINI_API_KEY=tu_api_key_aqui
 ```
 
-### 5. Añadir Comandia al PATH del sistema
+### 4. Añadir Comandia al PATH del sistema
 
 Añadir la carpeta al PATH es vital para que puedas ejecutar el comando `comandia` de forma global desde cualquier lugar de tu terminal.
 
