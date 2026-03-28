@@ -1,0 +1,4 @@
+#!/bin/bash
+
+# Ejecutamos Python usando la ruta relativa del script y pasamos todos los argumentos
+python "$(dirname "$0")/comandia.py" "$@"
